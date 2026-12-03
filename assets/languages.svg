@@ -13,14 +13,14 @@
 <clipPath id="bar"><rect x="20" y="48" width="380" height="8" rx="4"/></clipPath>
 <rect x="20" y="48" width="380" height="8" rx="4" fill="#eaeef2"/>
 <g clip-path="url(#bar)">
-<rect x="20.00" y="48" width="201.10" height="8" fill="#3572A5"/>
-<rect x="220.60" y="48" width="65.15" height="8" fill="#f1e05a"/>
-<rect x="285.25" y="48" width="27.99" height="8" fill="#00ADD8"/>
-<rect x="312.74" y="48" width="21.30" height="8" fill="#701516"/>
-<rect x="333.53" y="48" width="19.60" height="8" fill="#3178c6"/>
-<rect x="352.64" y="48" width="15.53" height="8" fill="#555555"/>
-<rect x="367.66" y="48" width="14.21" height="8" fill="#f7523f"/>
-<rect x="381.37" y="48" width="19.13" height="8" fill="#8b949e"/>
+<rect x="20.00" y="48" width="201.26" height="8" fill="#3572A5"/>
+<rect x="220.76" y="48" width="65.09" height="8" fill="#f1e05a"/>
+<rect x="285.35" y="48" width="27.96" height="8" fill="#00ADD8"/>
+<rect x="312.82" y="48" width="21.28" height="8" fill="#701516"/>
+<rect x="333.59" y="48" width="19.59" height="8" fill="#3178c6"/>
+<rect x="352.68" y="48" width="15.51" height="8" fill="#555555"/>
+<rect x="367.69" y="48" width="14.20" height="8" fill="#f7523f"/>
+<rect x="381.39" y="48" width="19.11" height="8" fill="#8b949e"/>
 </g>
 <circle cx="25.0" cy="76" r="5" fill="#3572A5"/>
 <text class="lang" x="36.0" y="80">Python</text>
