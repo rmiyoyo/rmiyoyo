@@ -13,27 +13,27 @@
 <clipPath id="bar"><rect x="20" y="48" width="380" height="8" rx="4"/></clipPath>
 <rect x="20" y="48" width="380" height="8" rx="4" fill="#21262d"/>
 <g clip-path="url(#bar)">
-<rect x="20.00" y="48" width="201.49" height="8" fill="#3572A5"/>
-<rect x="220.99" y="48" width="65.01" height="8" fill="#f1e05a"/>
-<rect x="285.50" y="48" width="27.93" height="8" fill="#00ADD8"/>
-<rect x="312.93" y="48" width="21.25" height="8" fill="#701516"/>
-<rect x="333.68" y="48" width="19.56" height="8" fill="#3178c6"/>
-<rect x="352.74" y="48" width="15.49" height="8" fill="#555555"/>
-<rect x="367.73" y="48" width="14.18" height="8" fill="#f7523f"/>
-<rect x="381.41" y="48" width="19.09" height="8" fill="#8b949e"/>
+<rect x="20.00" y="48" width="202.08" height="8" fill="#3572A5"/>
+<rect x="221.58" y="48" width="64.79" height="8" fill="#f1e05a"/>
+<rect x="285.88" y="48" width="27.84" height="8" fill="#00ADD8"/>
+<rect x="313.22" y="48" width="21.18" height="8" fill="#701516"/>
+<rect x="333.90" y="48" width="19.50" height="8" fill="#3178c6"/>
+<rect x="352.90" y="48" width="15.44" height="8" fill="#555555"/>
+<rect x="367.84" y="48" width="14.13" height="8" fill="#f7523f"/>
+<rect x="381.47" y="48" width="19.03" height="8" fill="#8b949e"/>
 </g>
 <circle cx="25.0" cy="76" r="5" fill="#3572A5"/>
 <text class="lang" x="36.0" y="80">Python</text>
-<text class="small" x="194.0" y="80" text-anchor="end">52.9%</text>
+<text class="small" x="194.0" y="80" text-anchor="end">53.0%</text>
 <circle cx="25.0" cy="98" r="5" fill="#f1e05a"/>
 <text class="lang" x="36.0" y="102">JavaScript</text>
-<text class="small" x="194.0" y="102" text-anchor="end">17.0%</text>
+<text class="small" x="194.0" y="102" text-anchor="end">16.9%</text>
 <circle cx="25.0" cy="120" r="5" fill="#00ADD8"/>
 <text class="lang" x="36.0" y="124">Go</text>
 <text class="small" x="194.0" y="124" text-anchor="end">7.2%</text>
 <circle cx="25.0" cy="142" r="5" fill="#701516"/>
 <text class="lang" x="36.0" y="146">Ruby</text>
-<text class="small" x="194.0" y="146" text-anchor="end">5.5%</text>
+<text class="small" x="194.0" y="146" text-anchor="end">5.4%</text>
 <circle cx="215.0" cy="76" r="5" fill="#3178c6"/>
 <text class="lang" x="226.0" y="80">TypeScript</text>
 <text class="small" x="384.0" y="80" text-anchor="end">5.0%</text>
