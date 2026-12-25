@@ -27,4 +27,4 @@ Laravel · Python · Django · Go · TypeScript · Vue · PostgreSQL · MySQL ·
   </picture>
 </p>
 
-[LinkedIn](https://www.linkedin.com/in/rmiyoyo) · [raphael@monicahr.com](mailto:raphael@monicahr.com) · [monicahr.com](https://monicahr.com)
+[LinkedIn](https://www.linkedin.com/in/raphael-miyoyo) · [raphael@monicahr.com](mailto:raphael@monicahr.com) · [monicahr.com](https://monicahr.com)
